@@ -4,10 +4,10 @@ function hyphenate_test
 %% Dependencies %%
 %
 % * MATLAB R2009b or later.
-% * hyphenate.m and test_text_fun.m, both from <www.mathworks.com/matlabcentral/fileexchange/61882>
+% * hyphenate.m and privateTextChk.m, both from <www.mathworks.com/matlabcentral/fileexchange/61882>
 %
-% See also HYPHENATE TEST_TEXT_FUN
-chk = test_text_fun(@hyphenate);
+% See also HYPHENATE PRIVATETEXTCHK
+chk = privateTextChk(@hyphenate);
 hytMain(chk)
 chk.start()
 hytMain(chk)

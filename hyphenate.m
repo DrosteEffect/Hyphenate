@@ -63,7 +63,7 @@ function parts = hyphenate(word,lhm,rhm)
 %
 % * MATLAB R2009b or later.
 %
-% See also CHAR CELLSTR STRING FPRINTF SPRINTF TEXT TITLE
+% See also HYPHENATE_TEST CHAR CELLSTR STRING FPRINTF SPRINTF TEXT TITLE
 % REGEXP IREGEXP ARBSORT ISSTRPROP CONTAINS PATTERN
 persistent exs exw trie
 %% Input Wrangling %%
